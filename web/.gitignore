@@ -1,0 +1,6 @@
+node_modules
+dist
+.env*
+*.log
+portfolio-preview.html
+.DS_Store

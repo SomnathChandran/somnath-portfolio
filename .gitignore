@@ -1,0 +1,19 @@
+# Dependencies and build outputs
+node_modules/
+dist/
+portfolio-preview.html
+
+# Environment files and secrets
+.env
+.env.*
+
+# Logs, OS, and editor files
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local-only files outside web/
+/AGENTS.md
+/Somnath-Portfolio.html
